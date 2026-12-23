@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="system-ui,sans-serif" font-size="13" fill="#1f2937"><rect width="480" height="240" rx="12" fill="#fff" stroke="#d1d5db"/><defs><clipPath id="a"><circle cx="60" cy="110" r="42"/></clipPath><clipPath id="b"><circle cx="220" cy="110" r="42"/></clipPath><clipPath id="c"><circle cx="380" cy="110" r="42"/></clipPath></defs>
+<g text-anchor="middle" font-weight="700"><text x="80" y="30">UNION</text><text x="240" y="30">INTERSECT</text><text x="400" y="30">ERASE (A − B)</text></g>
+<g stroke="#374151" stroke-width="2"><circle cx="60" cy="110" r="42" fill="#93c5fd"/><circle cx="100" cy="110" r="42" fill="#93c5fd" fill-opacity=".75"/>
+<circle cx="220" cy="110" r="42" fill="#fff"/><circle cx="260" cy="110" r="42" fill="#fff"/><circle cx="260" cy="110" r="42" fill="#3b82f6" clip-path="url(#b)"/>
+<circle cx="380" cy="110" r="42" fill="#93c5fd"/><circle cx="420" cy="110" r="42" fill="#fff" stroke-dasharray="5 3"/></g>
+<g text-anchor="middle" font-size="12"><text x="80" y="176">All area of A and B</text><text x="240" y="176">Only the common area</text><text x="400" y="176">A without the part under B</text>
+<text x="240" y="212">A = left circle, B = right circle. Output keeps attributes of both layers.</text></g></svg>
