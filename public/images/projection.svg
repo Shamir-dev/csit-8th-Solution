@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="system-ui,sans-serif" font-size="13" fill="#1f2937"><rect width="480" height="240" rx="12" fill="#fff" stroke="#d1d5db"/><text x="240" y="24" text-anchor="middle" font-weight="700">Map projection: earth shape onto a developable surface</text>
+<g fill="#dbeafe" stroke="#3b82f6" stroke-width="2"><circle cx="80" cy="115" r="38"/><circle cx="240" cy="130" r="38"/><circle cx="400" cy="115" r="38"/></g>
+<g fill="none" stroke="#f59e0b" stroke-width="2.5"><rect x="38" y="70" width="84" height="90"/><path d="M240 40L180 130H300Z"/><line x1="350" y1="153" x2="450" y2="153"/></g>
+<g text-anchor="middle"><text x="80" y="186" font-weight="700">Cylindrical</text><text x="80" y="204">Mercator, UTM</text>
+<text x="240" y="186" font-weight="700">Conic</text><text x="240" y="204">Albers, Lambert</text>
+<text x="400" y="186" font-weight="700">Planar (azimuthal)</text><text x="400" y="204">Polar maps</text>
+<text x="240" y="228" font-size="12">Every projection distorts shape, area, distance or direction</text></g></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="system-ui,sans-serif" font-size="13" fill="#1f2937"><rect width="480" height="240" rx="12" fill="#fff" stroke="#d1d5db"/><text x="240" y="22" text-anchor="middle" font-weight="700">Cloud service models: who manages what</text>
+<g font-size="11" text-anchor="end"><text x="92" y="60">Application</text><text x="92" y="88">Data</text><text x="92" y="116">Runtime</text><text x="92" y="144">Operating system</text><text x="92" y="172">Virtualization</text><text x="92" y="200">Servers, storage, network</text></g>
+<g fill="#bfdbfe" stroke="#fff" stroke-width="2"><rect x="100" y="42" width="110" height="26"/><rect x="100" y="70" width="110" height="26"/><rect x="100" y="98" width="110" height="26"/><rect x="100" y="126" width="110" height="26"/>
+<rect x="220" y="42" width="110" height="26"/><rect x="220" y="70" width="110" height="26"/></g>
+<g fill="#e5e7eb" stroke="#fff" stroke-width="2"><rect x="100" y="154" width="110" height="26"/><rect x="100" y="182" width="110" height="26"/>
+<rect x="220" y="98" width="110" height="26"/><rect x="220" y="126" width="110" height="26"/><rect x="220" y="154" width="110" height="26"/><rect x="220" y="182" width="110" height="26"/>
+<rect x="340" y="42" width="110" height="166"/></g>
+<g text-anchor="middle" font-weight="700"><text x="155" y="36">IaaS</text><text x="275" y="36">PaaS</text><text x="395" y="36">SaaS</text></g>
+<g text-anchor="middle" font-size="11"><text x="155" y="228">AWS EC2</text><text x="275" y="228">Google App Engine</text><text x="395" y="228">Gmail</text></g>
+<rect x="352" y="100" width="12" height="12" fill="#bfdbfe"/><text x="370" y="110" font-size="11">You</text><rect x="352" y="120" width="12" height="12" fill="#e5e7eb"/><text x="370" y="130" font-size="11">Provider</text></svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="system-ui,sans-serif" font-size="13" fill="#1f2937"><rect width="480" height="240" rx="12" fill="#fff" stroke="#d1d5db"/><defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9ca3af"/></pattern></defs>
+<text x="120" y="28" text-anchor="middle" font-weight="700">RASTER</text><text x="360" y="28" text-anchor="middle" font-weight="700">VECTOR</text>
+<g fill="#3b82f6"><rect x="30" y="140" width="28" height="28"/><rect x="58" y="112" width="28" height="28"/><rect x="86" y="84" width="28" height="28"/><rect x="114" y="84" width="28" height="28"/><rect x="142" y="56" width="28" height="28"/></g>
+<g fill="#f59e0b"><rect x="142" y="140" width="28" height="28"/><rect x="170" y="140" width="28" height="28"/><rect x="142" y="168" width="28" height="28"/><rect x="170" y="168" width="28" height="28"/></g>
+<rect x="30" y="56" width="168" height="140" fill="url(#g)" stroke="#6b7280"/>
+<text x="114" y="216" text-anchor="middle">Grid of cells, one value each</text>
+<circle cx="285" cy="80" r="6" fill="#ef4444"/><text x="297" y="84">Point (x, y)</text>
+<polyline points="265,190 320,140 380,165" fill="none" stroke="#3b82f6" stroke-width="3"/><text x="385" y="170">Line</text>
+<polygon points="360,100 430,95 440,140 380,150" fill="#fcd34d" stroke="#f59e0b" stroke-width="2"/><text x="388" y="125">Polygon</text>
+<text x="360" y="216" text-anchor="middle">Points, lines, polygons from coordinates</text></svg>
