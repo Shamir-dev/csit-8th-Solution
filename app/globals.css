@@ -28,3 +28,8 @@ a.card:hover { border-color:var(--c, var(--accent)); }
 .answer th, .answer td { border:1px solid var(--line); padding:6px 10px; text-align:left; }
 .answer pre { background:var(--line); padding:12px 14px; border-radius:8px; overflow-x:auto; font-size:14px; }
 .answer hr { border-color:var(--line); margin:1em 0; }
+.connect { position:relative; }
+.connect-pop { position:absolute; right:0; top:calc(100% + 10px); z-index:30; min-width:210px; padding:14px 16px; border-radius:16px; border:1px solid var(--line); background:var(--card); box-shadow:0 18px 40px -16px rgba(0,0,0,.55); }
+:root[data-theme="dark"] .connect-pop { background:linear-gradient(160deg, #16244f, #0a1230); }
+.soc { display:grid; place-items:center; width:44px; height:44px; border-radius:999px; border:1px solid var(--line); color:var(--ink); transition:transform .15s, background .15s, color .15s; }
+.soc:hover, .soc:focus-visible { background:var(--c); border-color:var(--c); color:#fff; transform:translateY(-2px); outline:none; }

@@ -1,0 +1,41 @@
+{
+  "name": "Advanced Database",
+  "code": "CSC461",
+  "order": 1,
+  "description": "Advanced database concepts: EER and relational models, object and object-relational databases, query processing, distributed databases, NoSQL and big data.",
+  "details": "",
+  "marks": "Full marks 60 + 20 + 20",
+  "credit": "3 credit hrs",
+  "units": [
+    {
+      "title": "Enhanced Entity Relationship Model and Relational Model",
+      "hrs": 8,
+      "topics": "ER model revised; subclasses, superclasses, inheritance; specialization and generalization and their constraints; union types; aggregation; relational model revised; converting ER and EER to relational; SQL and advanced features; file structures, hashing and indexing.",
+      "youtube": ""
+    },
+    {
+      "title": "Object and Object Relational Databases",
+      "hrs": 10,
+      "topics": "Object database concepts; object database extensions to SQL; ODMG object model and ODL; object database conceptual design; OQL; language binding in the ODMG standard.",
+      "youtube": ""
+    },
+    {
+      "title": "Query Processing and Optimization",
+      "hrs": 7,
+      "topics": "Concept of query processing; query trees and heuristics for optimization; choice of query execution plans; cost-based optimization.",
+      "youtube": ""
+    },
+    {
+      "title": "Distributed Databases, NOSQL Systems, and BigData",
+      "hrs": 12,
+      "topics": "Distributed database concepts and advantages; fragmentation, replication and allocation; types and architectures; NOSQL systems; CAP theorem; document, key-value, column and graph systems; BigData; MapReduce; Hadoop.",
+      "youtube": ""
+    },
+    {
+      "title": "Advanced Database Models, Systems, and Applications",
+      "hrs": 8,
+      "topics": "Active databases and triggers; temporal, spatial, multimedia and deductive database concepts; introduction to information retrieval and web search.",
+      "youtube": ""
+    }
+  ]
+}

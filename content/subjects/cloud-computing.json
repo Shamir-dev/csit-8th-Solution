@@ -1,0 +1,47 @@
+{
+  "name": "Introduction to Cloud Computing",
+  "code": "CSC467",
+  "order": 2,
+  "description": "Cloud computing fundamentals: architecture, virtualization, programming models, security, platforms and applications.",
+  "details": "",
+  "marks": "Full marks 60 + 20 + 20",
+  "credit": "3 credit hrs",
+  "units": [
+    {
+      "title": "Introduction to Cloud Computing",
+      "hrs": 6,
+      "topics": "Evolution; characteristics; types of cloud and cloud services; benefits and challenges; applications; cloud storage; service requirements; cloud and dynamic infrastructure; cloud adoption.",
+      "youtube": ""
+    },
+    {
+      "title": "Cloud Computing Architecture",
+      "hrs": 6,
+      "topics": "PaaS, SaaS, IaaS; public, private, community and hybrid clouds; cloud design and implementation using SOA; security, trust and privacy.",
+      "youtube": ""
+    },
+    {
+      "title": "Cloud Virtualization Technology",
+      "hrs": 10,
+      "topics": "Introduction and types of virtualization; implementation levels; benefits; server virtualization; virtualization software; types of hypervisor; load balancing; infrastructure requirements.",
+      "youtube": ""
+    },
+    {
+      "title": "Cloud Programming Models",
+      "hrs": 12,
+      "topics": "Thread programming; task programming; Map-Reduce programming; parallel efficiency of MapReduce; enterprise batch processing using Map-Reduce; comparison of thread, task and Map-Reduce.",
+      "youtube": ""
+    },
+    {
+      "title": "Cloud Security",
+      "hrs": 6,
+      "topics": "Security issues, challenges and risks; SaaS security; security monitoring; security architecture design; data and application security; virtual machine security; legal issues; multi-tenancy issues.",
+      "youtube": ""
+    },
+    {
+      "title": "Cloud Platforms and Applications",
+      "hrs": 12,
+      "topics": "Web services; AppEngine; Azure platform; Aneka; open challenges; scientific applications; business and consumer applications.",
+      "youtube": ""
+    }
+  ]
+}
