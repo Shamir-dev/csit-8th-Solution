@@ -1,7 +1,7 @@
 # Decap CMS configuration. Content is saved as JSON files in this GitHub repository.
 backend:
   name: github
-  repo: https://github.com/Shamir-dev/csit-8th-Solution   # <-- change this (example: aimrs/csit-exam)
+  repo: Shamir-dev/csit-8th-Solution   # <-- change this (example: aimrs/csit-exam)
   branch: main                                  # <-- the branch Netlify deploys
 
 # Used only when you run "npm run cms" locally (ignored on the live site).
