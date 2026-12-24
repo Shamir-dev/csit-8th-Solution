@@ -1,8 +1,11 @@
 import Link from "next/link";
+import { marked } from "marked";
 import { subjects, years } from "@/data/subjects";
 import { papers } from "@/data/papers";
-import { accents } from "@/data/theme";
+import { accentFor } from "@/data/theme";
 import { Arrow } from "@/components/Icons";
+import Ext from "@/components/Ext";
+import { getNotes, getPaperLinks, safeUrl } from "@/lib/cms";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => subjects.map((s) => ({ subject: s.slug }));
@@ -10,15 +13,19 @@ export const generateStaticParams = () => subjects.map((s) => ({ subject: s.slug
 export default async function Subject({ params }) {
   const { subject } = await params;
   const s = subjects.find((x) => x.slug === subject);
+  const notes = getNotes(subject);
+  const extraPapers = getPaperLinks(subject).filter((p) => !papers[`${subject}/${p.year}`]);
   const list = years.filter((y) => !["2078", "2075"].includes(y.id) || papers[`${subject}/${y.id}`]);
   return (
-    <div style={{ "--c": accents[subject] }}>
+    <div style={{ "--c": accentFor(subject) }}>
       <Link href="/" className="muted text-sm">← All subjects</Link>
       <div className="mt-3 flex flex-wrap items-center gap-3">
         <h1 className="text-4xl font-bold tracking-tight">{s.name}</h1>
         <span className="chip">{s.code}</span>
       </div>
-      <p className="muted mt-1">{s.marks} · {s.credit}</p>
+      <p className="muted mt-1">{[s.marks, s.credit].filter(Boolean).join(" · ")}</p>
+      {s.description ? <p className="mt-3 max-w-3xl">{s.description}</p> : null}
+      {s.details ? <div className="answer mt-2 max-w-3xl" dangerouslySetInnerHTML={{ __html: marked.parse(s.details) }} /> : null}
 
       <h2 className="mb-3 mt-10 text-xl font-semibold">Question papers</h2>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -29,21 +36,38 @@ export default async function Subject({ params }) {
         ) : (
           <div key={y.id} className="card muted">{y.label} · not added yet</div>
         ))}
+        {extraPapers.map((p) => safeUrl(p.pdf) ? (
+          <a key={p.slug} href={safeUrl(p.pdf)} target="_blank" rel="noopener noreferrer" className="card flex items-center justify-between font-medium">
+            {p.label || `${p.year} paper`} <span className="chip">PDF</span>
+          </a>
+        ) : null)}
       </div>
 
       <h2 className="mb-3 mt-10 text-xl font-semibold">Syllabus</h2>
       <div className="grid gap-4 md:grid-cols-2">
         {s.units.map((u, i) => (
-          <div key={u.title} className="card">
-            <div className="muted text-sm">Unit {i + 1} · {u.hrs} hrs</div>
+          <div key={`${u.title}-${i}`} className="card">
+            <div className="muted text-sm">Unit {i + 1}{u.hrs ? ` · ${u.hrs} hrs` : ""}</div>
             <div className="font-semibold">{u.title}</div>
-            <p className="muted mt-2 text-sm">{u.topics}</p>
+            {u.topics ? <p className="muted mt-2 text-sm">{u.topics}</p> : null}
+            <div className="mt-3 flex flex-wrap gap-2"><Ext href={u.youtube}>Watch video</Ext></div>
           </div>
         ))}
       </div>
 
       <h2 className="mb-3 mt-10 text-xl font-semibold">Notes</h2>
-      <div className="card muted">Notes are not added yet.</div>
+      {notes.length ? (
+        <div className="grid gap-4 md:grid-cols-2">
+          {notes.map((n) => (
+            <div key={n.slug} className="card">
+              {n.unit ? <div className="muted text-sm">Unit {n.unit}</div> : null}
+              <div className="font-semibold">{n.title}</div>
+              {n.description ? <p className="muted mt-2 text-sm">{n.description}</p> : null}
+              <div className="mt-3 flex flex-wrap gap-2"><Ext href={n.pdf}>Open PDF</Ext><Ext href={n.youtube}>Watch video</Ext></div>
+            </div>
+          ))}
+        </div>
+      ) : <div className="card muted">Notes are not added yet.</div>}
     </div>
   );
 }

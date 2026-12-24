@@ -1,0 +1,80 @@
+# Decap CMS configuration. Content is saved as JSON files in this GitHub repository.
+backend:
+  name: github
+  repo: https://github.com/Shamir-dev/csit-8th-Solution   # <-- change this (example: aimrs/csit-exam)
+  branch: main                                  # <-- the branch Netlify deploys
+
+# Used only when you run "npm run cms" locally (ignored on the live site).
+local_backend: true
+
+publish_mode: simple          # "Publish" commits straight to the branch, and Netlify rebuilds the site
+media_folder: public/uploads  # uploaded PDFs are stored in the repository
+public_folder: /uploads
+
+collections:
+  - name: subjects
+    label: Subjects and syllabus
+    label_singular: Subject
+    folder: content/subjects
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: name
+    summary: "{{name}} ({{code}})"
+    fields:
+      - { label: Subject name, name: name, widget: string }
+      - { label: Course code, name: code, widget: string }
+      - { label: Display order (1 appears first), name: order, widget: number, value_type: int, default: 10 }
+      - { label: Short description, name: description, widget: text, required: false }
+      - { label: Details, name: details, widget: markdown, required: false }
+      - { label: Marks line, name: marks, widget: string, required: false, hint: "Example: Full marks 60 + 20 + 20" }
+      - { label: Credit hours, name: credit, widget: string, required: false }
+      - label: Syllabus units
+        name: units
+        widget: list
+        summary: "{{fields.title}}"
+        fields:
+          - { label: Unit title, name: title, widget: string }
+          - { label: Hours, name: hrs, widget: number, value_type: int, required: false }
+          - { label: Unit description, name: topics, widget: text, required: false }
+          - { label: YouTube link for this unit, name: youtube, widget: string, required: false, hint: "Full link starting with https://" }
+
+  - name: notes
+    label: Notes
+    label_singular: Note
+    folder: content/notes
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: title
+    summary: "{{title}}"
+    fields:
+      - { label: Subject, name: subject, widget: relation, collection: subjects, search_fields: ["name"], value_field: "{{slug}}", display_fields: ["name"] }
+      - { label: Unit number, name: unit, widget: number, value_type: int, min: 1, required: false }
+      - { label: Title, name: title, widget: string }
+      - { label: Description, name: description, widget: text, required: false }
+      - { label: PDF (upload or paste a link), name: pdf, widget: file, required: false }
+      - { label: YouTube link, name: youtube, widget: string, required: false, hint: "Full link starting with https://" }
+      - { label: Sort order inside the unit, name: order, widget: number, value_type: int, default: 0, required: false }
+
+  - name: papers
+    label: Question paper PDFs
+    label_singular: Question paper
+    folder: content/papers
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    identifier_field: label
+    summary: "{{label}}"
+    fields:
+      - { label: Subject, name: subject, widget: relation, collection: subjects, search_fields: ["name"], value_field: "{{slug}}", display_fields: ["name"] }
+      - { label: Title shown on the site, name: label, widget: string, hint: "Example: 2083 paper" }
+      - { label: Year or code, name: year, widget: string, hint: "Use model, 2082, 2081, 2080, 2079, 2078 or 2075 to attach the PDF to an existing solved paper. Any other value (for example 2083) adds a new PDF-only card." }
+      - { label: PDF (upload or paste a link), name: pdf, widget: file, required: false }
+      - { label: YouTube link, name: youtube, widget: string, required: false, hint: "Full link starting with https://" }

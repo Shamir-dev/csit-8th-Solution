@@ -1,3 +1,7 @@
 node_modules
 .next
 out
+docs
+deploy.md
+SOLUTION_GUIDELINE.md
+PROGRESS.md

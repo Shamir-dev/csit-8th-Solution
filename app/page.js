@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { subjects } from "@/data/subjects";
-import { accents } from "@/data/theme";
+import { accentFor } from "@/data/theme";
 import { DbIcon, CloudIcon, GlobeIcon, Arrow, Doc, Hero } from "@/components/Icons";
 
 const icons = { "advanced-database": DbIcon, "cloud-computing": CloudIcon, gis: GlobeIcon };
@@ -14,9 +14,9 @@ export default function Home() {
       <p className="muted mt-4 text-lg">Choose a subject to view notes and study materials.</p>
       <div className="mt-10 grid gap-5 md:grid-cols-3">
         {subjects.map((s) => {
-          const Icon = icons[s.slug];
+          const Icon = icons[s.slug] || DbIcon;
           return (
-            <Link key={s.slug} href={`/${s.slug}`} className="sub-card" style={{ "--c": accents[s.slug] }}>
+            <Link key={s.slug} href={`/${s.slug}`} className="sub-card" style={{ "--c": accentFor(s.slug) }}>
               <span className="ico"><Icon /></span>
               <span className="chip mt-4 self-start">{s.code}</span>
               <div className="mt-3 text-2xl font-semibold leading-snug">{s.name}</div>

@@ -1,0 +1,53 @@
+{
+  "name": "Geographical Information System",
+  "code": "CSC468",
+  "order": 3,
+  "description": "Geographic information systems: data models, data capture, spatial analysis, spatial data infrastructure and open GIS.",
+  "details": "",
+  "marks": "Full marks 60 + 20 + 20",
+  "credit": "3 credit hrs",
+  "units": [
+    {
+      "title": "Introduction to Geographic Information System (GIS)",
+      "hrs": 5,
+      "topics": "Overview, concepts and components of GIS; origin and history; functions and benefits; scope and applications; DBMS and the concept of spatial and attribute data.",
+      "youtube": ""
+    },
+    {
+      "title": "Digital Mapping Concepts and Visualization",
+      "hrs": 5,
+      "topics": "Geographic features and attributes; thematic maps; map layers, scales and resolution; map outputs, elements, design and layout; map projection, coordinate systems and common projections; conversion among coordinate systems.",
+      "youtube": ""
+    },
+    {
+      "title": "Spatial Data Structure and Database Design",
+      "hrs": 6,
+      "topics": "Geographic phenomena and data modeling; objects and fields; vector and raster data models; spatial relationships and topology; data formats and conversion; spatial database design and geodatabase.",
+      "youtube": ""
+    },
+    {
+      "title": "Data Acquisition, Data Quality and Management",
+      "hrs": 9,
+      "topics": "Data capture methods; geo-referencing and digitization; data preparation, conversion and integration; spatial data quality and accuracy; GNSS; basics of remote sensing; integration of RS and GNSS data into GIS.",
+      "youtube": ""
+    },
+    {
+      "title": "Spatial Analysis",
+      "hrs": 10,
+      "topics": "Vector analysis: geo-processing, overlay, buffering, network analysis; raster analysis: local, focal and zonal operations, re-sampling, mosaic and clip, distance; interpolation, geo-statistics, GIS modeling; GIS programming: Model Builder, Python script tools, customizing QGIS with Python.",
+      "youtube": ""
+    },
+    {
+      "title": "Introduction to Spatial Data Infrastructure",
+      "hrs": 3,
+      "topics": "SDI concepts, components and trends; metadata and clearing house; system architecture for SDI interoperability; client-server architecture; SDI technologies; legal aspects.",
+      "youtube": ""
+    },
+    {
+      "title": "Open GIS",
+      "hrs": 7,
+      "topics": "Open concept in GIS; open source software for spatial analysis; web based GIS; open source GIS data; GIS application case studies.",
+      "youtube": ""
+    }
+  ]
+}
