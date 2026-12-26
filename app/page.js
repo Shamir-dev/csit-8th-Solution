@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { subjects } from "@/data/subjects";
 import { accentFor } from "@/data/theme";
-import { DbIcon, CloudIcon, GlobeIcon, Arrow, Doc, Hero } from "@/components/Icons";
+import { DbIcon, CloudIcon, GlobeIcon, DssIcon, Arrow, Doc, Hero } from "@/components/Icons";
 
-const icons = { "advanced-database": DbIcon, "cloud-computing": CloudIcon, gis: GlobeIcon };
+const icons = { "advanced-database": DbIcon, "cloud-computing": CloudIcon, gis: GlobeIcon, "decision-support-system-and-expert-system": DssIcon };
 
 export default function Home() {
   return (

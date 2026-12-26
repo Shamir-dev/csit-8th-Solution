@@ -1,4 +1,5 @@
 import { adbPapers } from "./adb-papers";
+import { dssPapers } from "./dss-papers";
 import { cloudPapers } from "./cloud-papers";
 import { oldPapers } from "./old-papers";
 import { gisPapers } from "./gis";
@@ -9,4 +10,5 @@ export const papers = {
   ...oldPapers,
   ...cloudPapers,
   ...adbPapers,
+  ...dssPapers,
 };

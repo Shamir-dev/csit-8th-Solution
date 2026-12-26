@@ -14,6 +14,9 @@ export const images = {
   hypervisor:   { match: ["hypervisor"], alt: "Type 1 and Type 2 hypervisors", src: "/images/hypervisor.svg", credit: "Original diagram", link: "" },
   mapReduce:    { match: ["map-reduce", "mapreduce", "map reduce"], alt: "MapReduce flow", src: "/images/mapreduce.svg", credit: "Original diagram", link: "" },
   cap:          { match: ["cap theorem"], alt: "CAP theorem", src: "/images/cap.svg", credit: "Original diagram", link: "" },
+  dssFramework: { match: ["dss framework"], alt: "DSS framework: data, model, dialog and knowledge components", src: "/images/dss-framework.svg", credit: "Original diagram", link: "" },
+  esArchitecture:{ match: ["architecture of expert system"], alt: "Expert system architecture: knowledge base and inference engine", src: "/images/expert-system.svg", credit: "Original diagram", link: "" },
+  fuzzyInference:{ match: ["fuzzy inference", "fuzzy reasoning process"], alt: "Fuzzy inference process: fuzzify, rules, aggregate, defuzzify", src: "/images/fuzzy-inference.svg", credit: "Original diagram", link: "" },
 };
 
 export const imagesFor = (text) => {

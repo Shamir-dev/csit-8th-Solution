@@ -71,7 +71,7 @@ Blocks: def, evolution, advantages, services, deploy, req, virt, hyper, mapred, 
 
 ## 9. Final status (23 Dec 2026)
 - **Build passes** (`next build`). Audit (`npx tsx audit.mts`): **216 of 216 questions answered, none below the word minimum.**
-- Papers: GIS 7 (model, 2082, 2081, 2080, 2079, 2078, 2075), Cloud 6 (model, 2082 to 2079, 2075), Advanced DB 6 (model, 2082 to 2079, 2075).
+- Papers: GIS 7 (model, 2082, 2081, 2080, 2079, 2078, 2075), Cloud 6 (model, 2082 to 2079, 2075), Advanced DB 6 (model, 2082 to 2079, 2075), Decision Support System and Expert System (CSC469) 2 (2080, model/2079). Audit total now 240 questions.
 - UI: dark "elegant" theme by default (matches the mock-up), white theme via the toggle, subject cards with accent colours (blue, green, orange), 78% width.
 - Deployment guide: `DEPLOY.md`.
 - Cautions: the 2075 sets for Advanced DB and Cloud use reconstructed question wording; "UMI" in ADB 2075 Q1 is unconfirmed (the answer says to check the original paper); GIS course code is CSC468 on TU papers but CSC482 in the user's mock-up.

@@ -1,0 +1,41 @@
+{
+  "name": "Decision Support System and Expert System",
+  "code": "CSC469",
+  "order": 4,
+  "description": "Uses of artificial intelligence in business decision making: decision-making process, designing and building decision support systems, expert systems and fuzzy expert systems.",
+  "details": "Course objectives: introduce intelligent business decision making; discuss design, development and evaluation of DSS; discuss models for building DSS; explain the concepts behind expert systems. Textbooks: Daniel J. Power, *Decision Support Systems: Concepts and Resources for Managers* (Praeger); I. Gupta and G. Nagpal, *Artificial Intelligence and Expert Systems* (Mercury Learning, 2020).",
+  "marks": "Full marks 60 + 20 + 20",
+  "credit": "3 credit hrs",
+  "units": [
+    {
+      "title": "Business Decision Making",
+      "hrs": 10,
+      "topics": "Supporting business decision making: introduction, history, conceptual perspective; decision support vs transaction processing systems; categories of DSS applications and products; DSS framework; building DSS. Gaining competitive advantage: technology trends, strategic DSS examples, IS planning, DSS benefits, limitations, risks and resistance. Business decision making process: managerial decisions, decision contexts, the process, good decision making, redesigning the process.",
+      "youtube": ""
+    },
+    {
+      "title": "Designing, Developing, and Evaluating DSS Systems",
+      "hrs": 10,
+      "topics": "Designing and evaluating DSS: design and development issues, decision-oriented diagnosis, feasibility study, development approaches, project management and participants. User interfaces: UI styles, ROMC design approach, building the DSS user interface, dialog and UI design guidelines, factors of UI design success. Architecture, networking and security: DSS architecture and IT infrastructure, networking issues, improving DSS security.",
+      "youtube": ""
+    },
+    {
+      "title": "Building DSS Systems",
+      "hrs": 10,
+      "topics": "Implementing communication-driven and group DSS; building data-driven and document-driven DSS; building knowledge-driven DSS; building model-driven DSS; building web-based and interorganizational DSS; evaluating DSS projects.",
+      "youtube": ""
+    },
+    {
+      "title": "Expert Systems",
+      "hrs": 8,
+      "topics": "Definition and features of expert systems; architecture and components; persons who interact with expert systems; advantages and disadvantages; expert systems development life cycle; sources of errors in expert system development.",
+      "youtube": ""
+    },
+    {
+      "title": "Fuzzy Expert Systems",
+      "hrs": 7,
+      "topics": "Fuzzy rules, fuzzy reasoning, need for fuzzy expert systems, operations on fuzzy expert systems, fuzzy inference systems and process, types of fuzzy expert systems, fuzzy controllers.",
+      "youtube": ""
+    }
+  ]
+}
