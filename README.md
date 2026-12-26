@@ -12,7 +12,7 @@ Try the admin locally: open a second terminal and run `npm run cms`, then open h
 
 ## 2. Deploy (free, on Netlify)
 1. Upload this folder to a **private GitHub repository**.
-2. Open `public/admin/config.yml` and replace `YOUR-GITHUB-USERNAME/YOUR-REPOSITORY` (and `branch` if it is not `main`). Commit.
+2. In `public/admin/config.yml`, make sure `repo:` is the GitHub repository Netlify builds from (for this repo it is already `Shamir-dev/csit-8th-Solution`; change it if you fork/deploy elsewhere, and `branch` if it is not `main`). Commit.
 3. On Netlify: Add new site, Import from Git, pick the repository. Settings come from `netlify.toml`, so just click Deploy.
 4. Admin login, one time only:
    - GitHub, Settings, Developer settings, OAuth Apps, New OAuth App. Homepage URL: your Netlify address. Callback URL: `https://api.netlify.com/auth/done`.
@@ -24,6 +24,6 @@ Try the admin locally: open a second terminal and run `npm run cms`, then open h
 - **Content you edit in /admin:** subjects, syllabus units, notes (PDF and YouTube links), question paper PDFs. Saved as JSON files in `content/`.
 - **Publish:** the admin commits to GitHub and Netlify rebuilds the site (1 to 2 minutes).
 - **Written solutions and diagrams:** in `data/` and `public/images/` (edited in code, not in the admin).
-- **Security:** only GitHub accounts with write access to the repository can log in. Keep the repository private, add no other collaborators and turn on GitHub two-factor login. Uploaded PDFs are public.
+- **Security:** only GitHub accounts with write access to the repository can log in, so turn on GitHub two-factor login and grant write access only to trusted editors. Uploaded PDFs are public. (Contributions to code/solutions still come in as pull requests — see [CONTRIBUTING.md](CONTRIBUTING.md).)
 - **Do not rename** a subject's file in `content/subjects/` (the name is its web address); change the display name instead.
-- **Developer notes:** see the `docs/` folder.
+- **Developer notes:** see `PROGRESS.md`, `SOLUTION_GUIDELINES.md` and `DEPLOY.md` in the repo root. Set the `NEXT_PUBLIC_SITE_URL` environment variable at build time to enable `sitemap.xml` URLs.

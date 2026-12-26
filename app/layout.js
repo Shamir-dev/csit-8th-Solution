@@ -4,7 +4,11 @@ import ThemeToggle from "@/components/ThemeToggle";
 import Connect from "@/components/Connect";
 import { CapIcon } from "@/components/Icons";
 
-export const metadata = { title: "CSIT 8th Sem Exam Assistant", description: "Free notes and solved papers" };
+export const metadata = {
+  title: { default: "CSIT 8th Sem Exam Assistant", template: "%s" },
+  description: "Free notes, syllabus and solved past papers for CSIT 8th semester (Advanced Database, Cloud Computing, GIS).",
+  icons: { icon: "/favicon.svg" },
+};
 
 const initTheme = `try{var t=localStorage.getItem("theme")||"dark";document.documentElement.dataset.theme=t}catch(e){}`;
 

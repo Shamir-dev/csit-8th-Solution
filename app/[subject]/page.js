@@ -10,12 +10,23 @@ import { getNotes, getPaperLinks, safeUrl } from "@/lib/cms";
 export const dynamicParams = false;
 export const generateStaticParams = () => subjects.map((s) => ({ subject: s.slug }));
 
+export async function generateMetadata({ params }) {
+  const { subject } = await params;
+  const s = subjects.find((x) => x.slug === subject);
+  if (!s) return {};
+  return {
+    title: `${s.name} (${s.code}) notes & solved papers | CSIT 8th Sem Exam Assistant`,
+    description: s.description || `Syllabus, notes and solved past papers for ${s.name}.`,
+  };
+}
+
 export default async function Subject({ params }) {
   const { subject } = await params;
   const s = subjects.find((x) => x.slug === subject);
   const notes = getNotes(subject);
   const extraPapers = getPaperLinks(subject).filter((p) => !papers[`${subject}/${p.year}`]);
-  const list = years.filter((y) => !["2078", "2075"].includes(y.id) || papers[`${subject}/${y.id}`]);
+  // Show every year consistently; missing years render as "not added yet" below.
+  const list = years;
   return (
     <div style={{ "--c": accentFor(subject) }}>
       <Link href="/" className="muted text-sm">← All subjects</Link>
