@@ -9,7 +9,7 @@ export const images = {
   remoteSensing:{ match: ["remote sensing", "electronic magnetic", "active and passive"], alt: "Remote sensing process", src: "/images/remote-sensing.svg", credit: "Original diagram", link: "" },
   gps:          { match: ["gps", "gnss"], alt: "How GPS works", src: "/images/gps.svg", credit: "Original diagram", link: "" },
   overlay:      { match: ["overlay", "intersect and clip"], alt: "Vector overlay operations", src: "/images/overlay.svg", credit: "Original diagram", link: "" },
-  topology:     { match: ["topolog", "spaghetti"], alt: "Vector topology", src: "", credit: "", link: "" },
+  topology:     { match: ["topolog", "spaghetti"], alt: "Vector topology: spaghetti vs proper topology", src: "/images/topology.svg", credit: "Original diagram", link: "" },
   serviceModels:{ match: ["paas", "service models", "iaas"], alt: "Cloud service models", src: "/images/service-models.svg", credit: "Original diagram", link: "" },
   hypervisor:   { match: ["hypervisor"], alt: "Type 1 and Type 2 hypervisors", src: "/images/hypervisor.svg", credit: "Original diagram", link: "" },
   mapReduce:    { match: ["map-reduce", "mapreduce", "map reduce"], alt: "MapReduce flow", src: "/images/mapreduce.svg", credit: "Original diagram", link: "" },

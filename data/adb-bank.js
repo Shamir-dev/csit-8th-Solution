@@ -1,6 +1,6 @@
 import { bank as cloudBank } from "./cloud-bank";
 import { gis2081 } from "./gis-2081";
-// Advanced Database shared answer blocks. See ADB_BLOCK_SPEC.md for the full list of block ids still to write.
+// Advanced Database shared answer blocks. See ADB_BLOCK_SPEC.md for the block list (all blocks written).
 export const bank = {
 
 heur: `**Heuristic optimization** improves a query by applying general rules that usually reduce the size of intermediate results, without calculating the exact cost of every plan. It works on the query tree: the optimizer rewrites the tree into an equivalent one that should run faster.

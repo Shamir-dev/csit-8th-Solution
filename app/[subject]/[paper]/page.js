@@ -10,6 +10,16 @@ export const dynamicParams = false;
 export const generateStaticParams = () =>
   Object.keys(papers).map((k) => { const [subject, paper] = k.split("/"); return { subject, paper }; });
 
+export async function generateMetadata({ params }) {
+  const { subject, paper } = await params;
+  const p = papers[`${subject}/${paper}`];
+  if (!p) return {};
+  return {
+    title: `${p.title} solved paper | CSIT 8th Sem Exam Assistant`,
+    description: `Solved ${p.title} question paper with model answers by mark weightage.`,
+  };
+}
+
 export default async function Paper({ params }) {
   const { subject, paper } = await params;
   const p = papers[`${subject}/${paper}`];
@@ -27,8 +37,8 @@ export default async function Paper({ params }) {
           <h2 className="text-xl font-semibold">{sec.name}</h2>
           <p className="muted mb-3 text-sm">{sec.rule}</p>
           <div className="grid gap-4">
-            {sec.questions.map((q) => (
-              <article key={q.text} className="card">
+            {sec.questions.map((q, qi) => (
+              <article key={`${sec.name}-${qi}`} className="card">
                 <div className="muted mb-1 text-sm">Q{++n} · {sec.marks} marks</div>
                 <p className="font-medium">{q.text}</p>
                 {q.answer ? (
