@@ -18,7 +18,7 @@ export default async function Paper({ params }) {
   return (
     <>
       <Link href={`/${subject}`} className="muted text-sm">← Back to subject</Link>
-      <h1 className="mt-2 text-3xl font-semibold">{p.title}</h1>
+      <h1 className="mt-2 text-2xl font-semibold sm:text-3xl">{p.title}</h1>
       <p className="muted">Full marks: 60 · Time: 3 hours</p>
       {p.note ? <p className="muted mt-2 text-sm">{p.note}</p> : null}
       {link ? <div className="mt-3 flex flex-wrap gap-2"><Ext href={link.pdf}>Question paper (PDF)</Ext><Ext href={link.youtube}>Watch video</Ext></div> : null}
@@ -36,7 +36,7 @@ export default async function Paper({ params }) {
                     <summary className="cursor-pointer font-medium" style={{ color: "var(--accent)" }}>Show solution</summary>
                     {imagesFor(q.text).map((im) => <Figure key={im.src} {...im} />)}
                     <div className="answer mt-3 border-t pt-3" style={{ borderColor: "var(--line)" }}
-                      dangerouslySetInnerHTML={{ __html: marked.parse(q.answer, { breaks: true, gfm: true }) }} />
+                      dangerouslySetInnerHTML={{ __html: marked.parse(q.answer, { breaks: true, gfm: true }).replaceAll("<table>", '<div class="table-scroll"><table>').replaceAll("</table>", "</table></div>") }} />
                   </details>
                 ) : <p className="muted mt-2 text-sm">Solution not added yet.</p>}
               </article>

@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <section className="relative pt-4">
       <div className="pointer-events-none absolute right-0 top-0 hidden w-72 md:block"><Hero /></div>
-      <h1 className="text-5xl font-bold tracking-tight">Pick a <span style={{ color: "var(--accent)" }}>subject</span></h1>
+      <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Pick a <span style={{ color: "var(--accent)" }}>subject</span></h1>
       <div className="mt-2 h-1 w-16 rounded" style={{ background: "var(--accent)" }} />
       <p className="muted mt-4 text-lg">Choose a subject to view notes and study materials.</p>
       <div className="mt-10 grid gap-5 md:grid-cols-3">
