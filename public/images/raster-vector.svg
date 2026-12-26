@@ -6,5 +6,5 @@
 <text x="114" y="216" text-anchor="middle">Grid of cells, one value each</text>
 <circle cx="285" cy="80" r="6" fill="#ef4444"/><text x="297" y="84">Point (x, y)</text>
 <polyline points="265,190 320,140 380,165" fill="none" stroke="#3b82f6" stroke-width="3"/><text x="385" y="170">Line</text>
-<polygon points="360,100 430,95 440,140 380,150" fill="#fcd34d" stroke="#f59e0b" stroke-width="2"/><text x="388" y="125">Polygon</text>
-<text x="360" y="216" text-anchor="middle">Points, lines, polygons from coordinates</text></svg>
+<polygon points="360,100 430,95 440,140 380,150" fill="#fcd34d" stroke="#f59e0b" stroke-width="2"/><text x="378" y="125">Polygon</text>
+<text x="360" y="216" text-anchor="middle">Points, lines, polygons</text></svg>
