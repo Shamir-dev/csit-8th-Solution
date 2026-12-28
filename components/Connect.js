@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { ShareIcon, GithubIcon, LinkedinIcon, InstagramIcon } from "./Icons";
 
 const links = [
-  { name: "Instagram", href: "https://www.instagram.com/shamiraryal?utm_source=qr&jplx=dG54bzc4a3NjbnV1", Icon: InstagramIcon, color: "#e1306c" },
+  { name: "Instagram", href: "https://www.instagram.com/shamiraryal/", Icon: InstagramIcon, color: "#e1306c" },
   { name: "GitHub", href: "https://github.com/Shamir-dev", Icon: GithubIcon, color: "#6e7681" },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/shamir-aryal-06754b352", Icon: LinkedinIcon, color: "#0a66c2" },
 ];

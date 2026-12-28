@@ -96,12 +96,8 @@ For a composed answer, add the counts of its blocks.
 1. Put the new files in `data/` (and SVGs in `public/images/`).
 2. Register in `data/papers.js` and, for images, in `data/images.js`.
 3. Run `npm run dev`; open `/advanced-database/2081` and expand a long answer.
-4. Update `PROGRESS.md` (status table and next steps).
 
-## 11. Ready-to-paste prompt for another tool
-"You are writing exam solutions for BSc CSIT 8th semester (Tribhuvan University), subject: <SUBJECT>. Follow SOLUTION_GUIDELINES.md exactly. Output only the JavaScript file(s): a block bank and the question mapping. 10-mark answers must be 400+ words and 5-mark answers 200+ words. Each answer: 2 to 3 short paragraphs (definition, background or process, example), then bullets, numbered steps, a table, and a one-line conclusion. Reuse blocks for repeated questions. Original wording, confirmed facts only. Here are the questions: <PASTE QUESTIONS>."
-
-## 12. Sample (5-mark, about 250 words)
+## 11. Sample (5-mark, about 250 words)
 **Q. Explain spatial interpolation techniques.**
 
 Spatial interpolation estimates values at **unsampled locations** from known sample points, such as rainfall or elevation. It rests on Tobler's law: nearby places are more alike than distant ones.

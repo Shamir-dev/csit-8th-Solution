@@ -12,7 +12,7 @@ DSS grew out of management information systems when organisations realised that 
 - **Interactive and user-controlled:** the decision maker drives the analysis and can change inputs, models and constraints.
 - **Semi-structured focus:** it helps where the problem is partly defined and partly a matter of judgment.
 - **Data, model and knowledge integration:** it brings several sources together instead of processing one transaction at a time.
-- **What-if and goal-seeking analysis:** users test scenarios such as "what happens to revenue ifгид the tax rate changes by 2 percent".
+- **What-if and goal-seeking analysis:** users test scenarios such as "what happens to revenue if the tax rate changes by 2 percent".
 - **Adaptability:** models and reports can be revised quickly as the problem or organisation changes.
 - **Support, not replacement:** the final choice and responsibility remain with the human decision maker.
 

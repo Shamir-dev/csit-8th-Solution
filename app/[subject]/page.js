@@ -27,7 +27,13 @@ export default async function Subject({ params }) {
       {s.description ? <p className="mt-3 max-w-3xl">{s.description}</p> : null}
       {s.details ? <div className="answer mt-2 max-w-3xl" dangerouslySetInnerHTML={{ __html: marked.parse(s.details).replaceAll("<table>", '<div class="table-scroll"><table>').replaceAll("</table>", "</table></div>") }} /> : null}
 
-      <h2 className="mb-3 mt-10 text-xl font-semibold">Question papers</h2>
+      <nav aria-label="Subject sections" className="mt-6 flex flex-wrap gap-2">
+        <a className="pill" href="#question-papers">Question papers</a>
+        <a className="pill" href="#syllabus">Syllabus</a>
+        <a className="pill" href="#notes">Notes</a>
+      </nav>
+
+      <h2 id="question-papers" className="mb-3 mt-10 text-xl font-semibold">Question papers</h2>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {list.map((y) => papers[`${subject}/${y.id}`] ? (
           <Link key={y.id} href={`/${subject}/${y.id}`} className="card flex items-center justify-between font-medium">
@@ -43,7 +49,7 @@ export default async function Subject({ params }) {
         ) : null)}
       </div>
 
-      <h2 className="mb-3 mt-10 text-xl font-semibold">Syllabus</h2>
+      <h2 id="syllabus" className="mb-3 mt-10 text-xl font-semibold">Syllabus</h2>
       <div className="grid gap-4 md:grid-cols-2">
         {s.units.map((u, i) => (
           <div key={`${u.title}-${i}`} className="card">
@@ -55,7 +61,7 @@ export default async function Subject({ params }) {
         ))}
       </div>
 
-      <h2 className="mb-3 mt-10 text-xl font-semibold">Notes</h2>
+      <h2 id="notes" className="mb-3 mt-10 text-xl font-semibold">Notes</h2>
       {notes.length ? (
         <div className="grid gap-4 md:grid-cols-2">
           {notes.map((n) => (

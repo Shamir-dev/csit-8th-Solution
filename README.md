@@ -1,6 +1,6 @@
 # CSIT Exam Assistant
 
-A free exam-prep site (notes, syllabus, solved papers) for Advanced Database, Cloud Computing and GIS, with an admin panel at `/admin`.
+A free exam-prep site (notes, syllabus, solved papers) for Advanced Database, Cloud Computing, GIS, and Decision Support System and Expert System, with an admin panel at `/admin`.
 
 ## 1. Run on your computer
 1. Install Node.js 20 or newer.
@@ -11,7 +11,7 @@ A free exam-prep site (notes, syllabus, solved papers) for Advanced Database, Cl
 Try the admin locally: open a second terminal and run `npm run cms`, then open http://localhost:3000/admin/index.html (changes are saved to your local files).
 
 ## 2. Deploy (free, on Netlify)
-1. Upload this folder to a **private GitHub repository**.
+1. Upload this folder to a GitHub repository. If it is public, all committed content and uploaded files are public.
 2. Open `public/admin/config.yml` and replace `YOUR-GITHUB-USERNAME/YOUR-REPOSITORY` (and `branch` if it is not `main`). Commit.
 3. On Netlify: Add new site, Import from Git, pick the repository. Settings come from `netlify.toml`, so just click Deploy.
 4. Admin login, one time only:
@@ -24,6 +24,6 @@ Try the admin locally: open a second terminal and run `npm run cms`, then open h
 - **Content you edit in /admin:** subjects, syllabus units, notes (PDF and YouTube links), question paper PDFs. Saved as JSON files in `content/`.
 - **Publish:** the admin commits to GitHub and Netlify rebuilds the site (1 to 2 minutes).
 - **Written solutions and diagrams:** in `data/` and `public/images/` (edited in code, not in the admin).
-- **Security:** only GitHub accounts with write access to the repository can log in. Keep the repository private, add no other collaborators and turn on GitHub two-factor login. Uploaded PDFs are public.
+- **Security:** only GitHub accounts with write access to the repository can log in. Protect those accounts with two-factor authentication. Content and uploaded PDFs are publicly accessible when the repository is public.
 - **Do not rename** a subject's file in `content/subjects/` (the name is its web address); change the display name instead.
-- **Developer notes:** see the `docs/` folder.
+- **Developer notes:** see `SOLUTION_GUIDELINES.md` and `ADB_BLOCK_SPEC.md`.
