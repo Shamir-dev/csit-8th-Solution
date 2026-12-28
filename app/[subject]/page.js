@@ -20,12 +20,12 @@ export default async function Subject({ params }) {
     <div style={{ "--c": accentFor(subject) }}>
       <Link href="/" className="muted text-sm">← All subjects</Link>
       <div className="mt-3 flex flex-wrap items-center gap-3">
-        <h1 className="text-4xl font-bold tracking-tight">{s.name}</h1>
+        <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{s.name}</h1>
         <span className="chip">{s.code}</span>
       </div>
       <p className="muted mt-1">{[s.marks, s.credit].filter(Boolean).join(" · ")}</p>
       {s.description ? <p className="mt-3 max-w-3xl">{s.description}</p> : null}
-      {s.details ? <div className="answer mt-2 max-w-3xl" dangerouslySetInnerHTML={{ __html: marked.parse(s.details) }} /> : null}
+      {s.details ? <div className="answer mt-2 max-w-3xl" dangerouslySetInnerHTML={{ __html: marked.parse(s.details).replaceAll("<table>", '<div class="table-scroll"><table>').replaceAll("</table>", "</table></div>") }} /> : null}
 
       <h2 className="mb-3 mt-10 text-xl font-semibold">Question papers</h2>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
