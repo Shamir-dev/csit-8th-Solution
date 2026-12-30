@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240" font-family="system-ui,sans-serif" font-size="13" fill="#1f2937"><rect width="480" height="240" rx="12" fill="#fff" stroke="#d1d5db"/><g text-anchor="middle" font-weight="700"><text x="120" y="26">TYPE 1 (bare metal)</text><text x="360" y="26">TYPE 2 (hosted)</text></g>
+<g stroke="#fff" stroke-width="2" text-anchor="middle" font-size="12">
+<rect x="30" y="150" width="180" height="30" fill="#9ca3af"/><rect x="30" y="118" width="180" height="30" fill="#f59e0b"/><rect x="30" y="60" width="88" height="56" fill="#93c5fd"/><rect x="122" y="60" width="88" height="56" fill="#93c5fd"/>
+<rect x="270" y="170" width="180" height="26" fill="#9ca3af"/><rect x="270" y="142" width="180" height="26" fill="#d1d5db"/><rect x="270" y="114" width="180" height="26" fill="#f59e0b"/><rect x="270" y="52" width="88" height="60" fill="#93c5fd"/><rect x="362" y="52" width="88" height="60" fill="#93c5fd"/></g>
+<g text-anchor="middle" font-size="12"><text x="74" y="92">VM 1</text><text x="166" y="92">VM 2</text><text x="120" y="138">Hypervisor</text><text x="120" y="170">Hardware</text>
+<text x="314" y="86">VM 1</text><text x="406" y="86">VM 2</text><text x="360" y="132">Hypervisor</text><text x="360" y="160">Host OS</text><text x="360" y="188">Hardware</text>
+<text x="120" y="214">Xen, Hyper-V, VMware ESXi</text><text x="360" y="214">VirtualBox, VMware Workstation</text></g></svg>
