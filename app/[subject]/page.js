@@ -15,7 +15,11 @@ export default async function Subject({ params }) {
   const s = subjects.find((x) => x.slug === subject);
   const notes = getNotes(subject);
   const extraPapers = getPaperLinks(subject).filter((p) => !papers[`${subject}/${p.year}`]);
+<<<<<<< HEAD
   const list = years.filter((y) => !["2078", "2076", "2075"].includes(y.id) || papers[`${subject}/${y.id}`]);
+=======
+  const list = years.filter((y) => !["2078", "2075"].includes(y.id) || papers[`${subject}/${y.id}`]);
+>>>>>>> origin/main
   return (
     <div style={{ "--c": accentFor(subject) }}>
       <Link href="/" className="muted text-sm">← All subjects</Link>

@@ -477,6 +477,7 @@ Typical features are exception reports and traffic lights, drill-down from compa
 
 **Illustration:** draw a single executive dashboard with KPI tiles, trend sparkline and exception list.`,
 
+<<<<<<< HEAD
   gooddecision: `A **good decision** is one made through a sound process with the best information available at the time. It is judged by how it was made, because chance can spoil even a careful choice.
 
 **Features of a good decision**
@@ -867,6 +868,8 @@ Moving from type 1 to type 7, the system does more of the decision work and the 
 **Example:** in one company, a clerk checks stock (file drawer), a manager forecasts profit (accounting model) and a planner optimises production (optimization model).
 
 **Conclusion:** the taxonomy helps developers match the kind of support to the decision being made.`,
+=======
+>>>>>>> origin/main
 };
 
 export const dssBank = bank;
