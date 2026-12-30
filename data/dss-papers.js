@@ -1,11 +1,7 @@
 import { bank } from "./dss-bank";
 
 // Question wording from the HamroCSIT question bank for CSC469:
-<<<<<<< HEAD
 // 2076, 2079-2082 papers and the model set. Answers are original (see dss-bank.js).
-=======
-// 2080 paper and the 2079 model set. Answers are original (see dss-bank.js).
->>>>>>> origin/main
 const ans = (...ids) => (ids.every((i) => bank[i]) ? ids.map((i) => bank[i]).join("\n\n") : undefined);
 const q = (text, ...ids) => ({ text, answer: ids.length ? ans(...ids) : undefined });
 const mk = (title, a, b, note) => ({
@@ -18,7 +14,6 @@ const mk = (title, a, b, note) => ({
 });
 
 export const dssPapers = {
-<<<<<<< HEAD
   "decision-support-system-and-expert-system/2082": mk(
     "Decision Support System and Expert System 2082",
     [
@@ -94,8 +89,6 @@ export const dssPapers = {
       q("Which AI methods are used in KMS? Explain."),
     ] }],
   },
-=======
->>>>>>> origin/main
   "decision-support-system-and-expert-system/2080": mk(
     "Decision Support System and Expert System 2080",
     [
